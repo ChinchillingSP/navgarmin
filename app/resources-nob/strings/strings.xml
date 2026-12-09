@@ -1,0 +1,70 @@
+<resources>
+    <!-- Norsk bokmål: brukes når klokka er satt til norsk -->
+    <string id="AppName">NavGarmin</string>
+
+    <!-- skjermbilder -->
+    <string id="Acquiring">Søker etter GPS...</string>
+    <string id="DrawingChart">tegner kart...</string>
+    <string id="Drawing">tegner...</string>
+    <string id="DepthLabel">m dybde</string>
+    <string id="Knots">KNOP</string>
+    <string id="Kmh">KM/T</string>
+    <string id="Course">KURS</string>
+    <string id="Heart">PULS</string>
+    <string id="TripDist">DISTANSE</string>
+    <string id="TripTime">TID</string>
+    <string id="TripAvg">SNITT</string>
+    <string id="TripMax">MAKS</string>
+    <string id="ClockTime">KLOKKA</string>
+    <string id="RaceStart">START</string>
+    <string id="CdBegin">START starter</string>
+    <string id="CdSync">START justerer</string>
+    <string id="OnShoal">PÅ GRUNNEN</string>
+    <string id="ShoalAt">GRUNNE </string>
+    <string id="Paused">PAUSE</string>
+    <string id="Land">land</string>
+    <string id="Dries">tørr</string>
+    <string id="NmUnit">nm</string>
+    <string id="DraftTitle">BÅTENS DYPGANG</string>
+    <string id="StartAccept">START bekrefter</string>
+
+    <!-- menyer -->
+    <string id="Menu">Meny</string>
+    <string id="RecStart">Ta opp aktivitet</string>
+    <string id="RecStartSub">til Garmin Connect</string>
+    <string id="RecStop">Stopp opptak</string>
+    <string id="RecStopSub">lagre eller forkast</string>
+    <string id="Alarm">Grunnealarm</string>
+    <string id="AlarmSub">under 3 m innen 20 m</string>
+    <string id="Zoom">Zoom</string>
+    <string id="AutoZoom">Automatisk zoom</string>
+    <string id="Layers">Kartlag</string>
+    <string id="Draft">Dypgang</string>
+    <string id="CourseUp">Kurs opp</string>
+    <string id="Units">Enheter</string>
+    <string id="ResetTrip">Nullstill tur</string>
+    <string id="ResetQ">Nullstille turtellerne?</string>
+    <string id="Demo">Demomodus</string>
+    <string id="DemoSub">simulert båt</string>
+    <string id="Contours">Dybdekurver</string>
+    <string id="Soundings">Dybdetall</string>
+    <string id="Aids">Fyr og bøyer</string>
+    <string id="Dangers">Farer</string>
+    <string id="Speed">Fart</string>
+    <string id="Distance">Distanse</string>
+    <string id="KnotsLower">knop</string>
+    <string id="Miles">nautiske mil</string>
+
+    <!-- opptak -->
+    <string id="ActivityName">Seiling</string>
+    <string id="Activity">Aktivitet</string>
+    <string id="Save">Lagre</string>
+    <string id="ToConnect">til Garmin Connect</string>
+    <string id="Resume">Fortsett</string>
+    <string id="Discard">Forkast</string>
+    <string id="Saved">Lagret</string>
+    <string id="Discarded">Forkastet</string>
+    <string id="Recording">Tar opp</string>
+    <string id="NoGpsDemo">Ingen GPS i demo</string>
+    <string id="NotAvailable">Ikke tilgjengelig</string>
+</resources>

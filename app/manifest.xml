@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <iq:manifest xmlns:iq="http://www.garmin.com/xml/connectiq" version="3">
-    <iq:application entry="NavApp" id="59e12d33203d45cea9c35b2e59d93f20" launcherIcon="@Drawables.LauncherIcon" minSdkVersion="3.0.0" name="@Strings.AppName" type="watch-app" version="0.1.0">
+    <iq:application entry="NavApp" id="59e12d33203d45cea9c35b2e59d93f20" launcherIcon="@Drawables.LauncherIcon" minSdkVersion="3.0.0" name="@Strings.AppName" type="watch-app" version="0.2.0">
         <iq:products>
             <iq:product id="fr945"/>
             <iq:product id="fr945lte"/>
@@ -13,6 +13,7 @@
         <iq:languages>
             <iq:language>eng</iq:language>
             <iq:language>spa</iq:language>
+            <iq:language>nob</iq:language>
         </iq:languages>
         <iq:barrels/>
     </iq:application>

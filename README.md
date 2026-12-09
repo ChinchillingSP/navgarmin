@@ -26,7 +26,9 @@ to Garmin Connect.
 Windows shows files on the watch as 0 bytes, so you cannot check the copy that way.
 If the app shows an error icon when you open it, copy it again.
 
-The app follows the watch language: English, or Spanish if the watch is set to Spanish.
+The app follows the watch language: **Norwegian (Bokmål)** if the watch is set to
+Norwegian, Spanish if it is set to Spanish, and English otherwise. Appen er på norsk
+når klokka er satt til norsk.
 
 ## Using it
 
@@ -193,7 +195,8 @@ C:\venv\navgarmin\Scripts\python preview.py ..\app\resources\tiles ..\data\previ
   ```
 
   Put that value as `id` in `app/manifest.xml` and change `AppName` in
-  `app/resources/strings/strings.xml` and `app/resources-spa/strings/strings.xml`.
+  `app/resources/strings/strings.xml`, `app/resources-spa/strings/strings.xml` and
+  `app/resources-nob/strings/strings.xml`.
 
 ### 6. Build and install
 
