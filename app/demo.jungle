@@ -1,0 +1,3 @@
+project.manifest = manifest.xml
+# Simulador: arranca con el barco simulado de Oslo a Drøbak
+base.excludeAnnotations = nodemo;cycle

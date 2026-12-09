@@ -1,0 +1,16 @@
+# Your private Connect IQ developer key: never commit it
+keys/
+*.der
+*.pem
+
+# Build output (the ready-made .prg is published as a GitHub Release)
+app/bin/
+*.prg
+
+# Downloaded source data (hundreds of MB; fetch_open_data.py downloads it again)
+data/
+
+# Python
+.venv/
+venv/
+__pycache__/

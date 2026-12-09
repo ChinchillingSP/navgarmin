@@ -1,0 +1,70 @@
+<resources>
+    <!-- Inglés: idioma por defecto.  El español está en resources-spa. -->
+    <string id="AppName">NavGarmin</string>
+
+    <!-- pantallas -->
+    <string id="Acquiring">Acquiring GPS...</string>
+    <string id="DrawingChart">drawing chart...</string>
+    <string id="Drawing">drawing...</string>
+    <string id="DepthLabel">m depth</string>
+    <string id="Knots">KNOTS</string>
+    <string id="Kmh">KM/H</string>
+    <string id="Course">COURSE</string>
+    <string id="Heart">HEART</string>
+    <string id="TripDist">DISTANCE</string>
+    <string id="TripTime">TIME</string>
+    <string id="TripAvg">AVG</string>
+    <string id="TripMax">MAX</string>
+    <string id="ClockTime">TIME</string>
+    <string id="RaceStart">START</string>
+    <string id="CdBegin">START to begin</string>
+    <string id="CdSync">START to sync</string>
+    <string id="OnShoal">ON SHOAL</string>
+    <string id="ShoalAt">SHOAL </string>
+    <string id="Paused">PAUSED</string>
+    <string id="Land">land</string>
+    <string id="Dries">dries</string>
+    <string id="NmUnit">nm</string>
+    <string id="DraftTitle">BOAT DRAFT</string>
+    <string id="StartAccept">START to accept</string>
+
+    <!-- menús -->
+    <string id="Menu">Menu</string>
+    <string id="RecStart">Record activity</string>
+    <string id="RecStartSub">for Garmin Connect</string>
+    <string id="RecStop">Stop recording</string>
+    <string id="RecStopSub">save or discard</string>
+    <string id="Alarm">Shallow alarm</string>
+    <string id="AlarmSub">3 m shoal within 20 m</string>
+    <string id="Zoom">Zoom</string>
+    <string id="AutoZoom">Auto zoom</string>
+    <string id="Layers">Layers</string>
+    <string id="Draft">Draft</string>
+    <string id="CourseUp">Course up</string>
+    <string id="Units">Units</string>
+    <string id="ResetTrip">Reset trip</string>
+    <string id="ResetQ">Reset trip counters?</string>
+    <string id="Demo">Demo mode</string>
+    <string id="DemoSub">simulated boat</string>
+    <string id="Contours">Depth contours</string>
+    <string id="Soundings">Soundings</string>
+    <string id="Aids">Lights and buoys</string>
+    <string id="Dangers">Dangers</string>
+    <string id="Speed">Speed</string>
+    <string id="Distance">Distance</string>
+    <string id="KnotsLower">knots</string>
+    <string id="Miles">nautical miles</string>
+
+    <!-- grabación -->
+    <string id="ActivityName">Sailing</string>
+    <string id="Activity">Activity</string>
+    <string id="Save">Save</string>
+    <string id="ToConnect">to Garmin Connect</string>
+    <string id="Resume">Resume</string>
+    <string id="Discard">Discard</string>
+    <string id="Saved">Saved</string>
+    <string id="Discarded">Discarded</string>
+    <string id="Recording">Recording</string>
+    <string id="NoGpsDemo">No GPS in demo</string>
+    <string id="NotAvailable">Not available</string>
+</resources>

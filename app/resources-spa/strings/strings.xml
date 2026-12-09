@@ -1,0 +1,70 @@
+<resources>
+    <!-- Español: se usa cuando el reloj está en español -->
+    <string id="AppName">NavGarmin</string>
+
+    <!-- pantallas -->
+    <string id="Acquiring">Buscando GPS...</string>
+    <string id="DrawingChart">dibujando carta...</string>
+    <string id="Drawing">dibujando...</string>
+    <string id="DepthLabel">m prof.</string>
+    <string id="Knots">NUDOS</string>
+    <string id="Kmh">KM/H</string>
+    <string id="Course">RUMBO</string>
+    <string id="Heart">PULSO</string>
+    <string id="TripDist">DISTANCIA</string>
+    <string id="TripTime">TIEMPO</string>
+    <string id="TripAvg">MEDIA</string>
+    <string id="TripMax">MAXIMA</string>
+    <string id="ClockTime">HORA</string>
+    <string id="RaceStart">SALIDA</string>
+    <string id="CdBegin">START inicia</string>
+    <string id="CdSync">START sincroniza</string>
+    <string id="OnShoal">SOBRE BAJO</string>
+    <string id="ShoalAt">BAJO a </string>
+    <string id="Paused">PAUSA</string>
+    <string id="Land">tierra</string>
+    <string id="Dries">seca</string>
+    <string id="NmUnit">mn</string>
+    <string id="DraftTitle">CALADO DEL BARCO</string>
+    <string id="StartAccept">START acepta</string>
+
+    <!-- menús -->
+    <string id="Menu">Menú</string>
+    <string id="RecStart">Grabar actividad</string>
+    <string id="RecStartSub">para Garmin Connect</string>
+    <string id="RecStop">Parar grabación</string>
+    <string id="RecStopSub">guardar o descartar</string>
+    <string id="Alarm">Alarma calado</string>
+    <string id="AlarmSub">bajo de 3 m a 20 m</string>
+    <string id="Zoom">Zoom</string>
+    <string id="AutoZoom">Zoom auto</string>
+    <string id="Layers">Capas</string>
+    <string id="Draft">Calado</string>
+    <string id="CourseUp">Rumbo arriba</string>
+    <string id="Units">Unidades</string>
+    <string id="ResetTrip">Contadores a cero</string>
+    <string id="ResetQ">¿Poner a cero los contadores?</string>
+    <string id="Demo">Modo demo</string>
+    <string id="DemoSub">barco simulado</string>
+    <string id="Contours">Isobatas</string>
+    <string id="Soundings">Sondas</string>
+    <string id="Aids">Boyas y faros</string>
+    <string id="Dangers">Peligros</string>
+    <string id="Speed">Velocidad</string>
+    <string id="Distance">Distancia</string>
+    <string id="KnotsLower">nudos</string>
+    <string id="Miles">millas</string>
+
+    <!-- grabación -->
+    <string id="ActivityName">Vela</string>
+    <string id="Activity">Actividad</string>
+    <string id="Save">Guardar</string>
+    <string id="ToConnect">a Garmin Connect</string>
+    <string id="Resume">Seguir</string>
+    <string id="Discard">Descartar</string>
+    <string id="Saved">Guardada</string>
+    <string id="Discarded">Descartada</string>
+    <string id="Recording">Grabando</string>
+    <string id="NoGpsDemo">Sin GPS en demo</string>
+    <string id="NotAvailable">No disponible</string>
+</resources>
